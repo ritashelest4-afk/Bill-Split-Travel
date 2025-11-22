@@ -1,0 +1,102 @@
+body {
+    background-image: url(annie-spratt-wZjrJFGIhi8-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.heading {
+    display: flex;
+    justify-content: center;
+    margin-left: 300px;
+    padding: 20px;
+    color: rgb(1, 104, 8);
+    font-family: "Montserrat", sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    font-family: "Montserrat", sans-serif; 
+    color: rgb(150, 16, 16);
+    text-transform: uppercase;
+}
+
+
+#btn {
+    color: rgb(1, 104, 8);
+    font-family: "Montserrat", sans-serif;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 5px 15px;
+    width: 100%;
+}
+
+
+#btn:hover {
+    background-color: rgb(186, 228, 214);
+}
+
+.here:link {
+    text-decoration: none;
+}
+
+#container {
+    background-color: rgba(94, 97, 93, 0.9);
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    border-radius: 40px;
+    width: 600px;
+    height: 725px;
+    color:white;
+    font-family: "Montserrat", sans-serif;
+    margin-left: 150px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    padding: 20px;
+}
+
+input {
+    font-family: "Montserrat", sans-serif;
+    padding: 5px;
+}
+
+.number {
+    align-self: center;
+}
+
+#submit {
+    background-color: rgb(204, 32, 32);
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    color: beige;
+    width: 500px;
+    margin-left: 50px;
+}
+
+#showTotalAmountToPay {
+    display: flex;
+}
+
+#TotalAmount, #BillSplit {
+    background-color: rgba(117, 214, 108, 0.4);
+    margin: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid black;
+    margin-left: 70px;
+    height: 140px;
+    border: none;
+}
+
+p {
+    font-family: "Montserrat", sans-serif;
+}
+
