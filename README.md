@@ -8,6 +8,12 @@ A lightweight JavaScript utility for splitting bills and expenses between people
 - View slide show
 - Сards with information about what sights.
 
+### My project provides the following interface:
+
+![Application main screen](assets/China.png)
+
+![Demo application](assets/China-one.gif)
+
 ## Use of technology
 
 - HTML5 
